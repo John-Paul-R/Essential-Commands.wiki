@@ -1,6 +1,4 @@
 
-# Permissions Documentation
-
 ## Overview
 
 All commands and sub-commands have their own permissions node in the form:
