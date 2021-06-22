@@ -3,6 +3,8 @@
 
 ## Options
 
+*Options marked with ~~strikethrough~~ are not yet fully implemented.*
+
 Config Var | Default Value | Acceptable Values
 ---|---|---
 formatting_default                 | gold           | Formatting Code, Style JSON
@@ -14,7 +16,7 @@ enable_spawn                       | true           | boolean
 enable_tpa                         | true           | boolean
 enable_warp                        | true           | boolean
 home_limit                         | 1              | integer
-teleport_cooldown                  | 1D             | double (seconds)
+~~teleport_cooldown~~                  | 1D             | double (seconds)
 teleport_delay                     | 0D             | double (seconds)
 allow_back_on_death                | false          | boolean
 teleport_request_duration          | 60             | integer (seconds)
