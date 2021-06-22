@@ -46,3 +46,5 @@ See ["Formatting codes"](https://minecraft.fandom.com/wiki/Formatting_codes) on 
 ### Style JSON
 
 See [Raw JSON text format](https://minecraft.fandom.com/wiki/Raw_JSON_text_format#Java_Edition) on the minecraft wiki.
+
+Example: `{"italic":"true", "color":"light_purple"}`
