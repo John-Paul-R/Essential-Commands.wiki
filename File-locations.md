@@ -7,7 +7,7 @@ These locations may change in the future. Such changes will be documented here
 and in the changelog of the update in which they are modified.
 
 The `.dat` files are stored using Minecraft's compressed NBT format. You can read and modify them manually
-with a tool like [NBT Explorer](https://github.com/jaquadro/NBTExplorer)
+with a tool like [NBT Explorer](https://github.com/jaquadro/NBTExplorer).
 
 File Contents | Location
 ---|---
