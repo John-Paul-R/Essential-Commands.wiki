@@ -11,6 +11,8 @@ Grant access to all subcommands using wildcards, like so:
 
 `essentialcommands.<command>.*`
 
+*Note: The config option `use permissions api` must be set to `true` in order for permissions to have an effect.*
+
 ## Command Permission Nodes
 
 Command | Permission | Description
