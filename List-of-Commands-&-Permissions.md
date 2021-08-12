@@ -18,7 +18,7 @@ Grant access to all subcommands using wildcards, like so:
 Command | Permission | Description
 --------|------------|------------
 /tpa \<player>        |   `essentialcommands.tpa`   |   Request to teleport to a player.
-/tpahere \<player>    |   `essentialcommands.tpa`   | Request that a player teleports to you.
+/tpahere \<player>    |   `essentialcommands.tpahere`   | Request that a player teleports to you.
 /tpaccept \<player>   |   `essentialcommands.tpaccept`  |   Accept player's teleport request.
 /tpdeny \<player>     |   `essentialcommands.tpdeny`    |   Deny Player's teleport request.
 /home set \<home_name>    |   `essentialcommands.home.set`  |   Set a personal home location.
