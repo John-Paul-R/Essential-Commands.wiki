@@ -42,6 +42,7 @@ broadcast_to_ops                    | false          | boolean
 nick_reveal_on_hover                | true           | boolean
 enable_experimental_essentialsx_converter | false    | boolean
 grant_lowest_numeric_by_default     | true           | boolean
+language                            | en_us          | (see language ids below)
 
 *Note: if `use_permissions_api` is set to true, OPs are treated as having all permissions (thus making the `ops_bypass_teleport_rules` config option do nothing).*
 
@@ -84,3 +85,10 @@ Essentially, any value that works for `/tellraw`'s message field. (JSON text or 
 You can use a tellraw generator like [MinecraftJson](https://www.minecraftjson.com/) to create this JSON text with a graphical interface and preview.
 
 Examples: `"Alexandra"`, `{"text":"Alex","color":"green","bold":true}`
+
+## Languages
+
+List of supported language ids (use these in the "language" config option):
+
+  - en_us
+  - zh_cn
