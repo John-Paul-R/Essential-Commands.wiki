@@ -91,4 +91,4 @@ Examples: `"Alexandra"`, `{"text":"Alex","color":"green","bold":true}`
 List of supported language ids (use these in the "language" config option):
 
   - en_us
-  - zh_cn
+  - zh_cn (Courtesy of @MikhailTapio)
