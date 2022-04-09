@@ -39,8 +39,17 @@ Command | Permission | Description
 /randomteleport \|\| /rtp   | `essentialcommands.randomteleport`    | Teleport to a random location a preset (in config) distance from the spawn.
 /fly                    | `essentialcommands.fly.self`      | Toggle ability to fly for self.
 /fly \<target-player>   | `essentialcommands.fly.others`    | Toggle ability to fly for target player.
-/workbench              | `essentialcommands.workbench`     | Open a crafting table screen.
+/workbench              | `essentialcommands.workbench`     | Open a workbench (crafting table) screen.
+/grindstone             | `essentialcommands.workbench`     | Open a grindstone screen.
+/stonecutter            | `essentialcommands.workbench`     | Open a stonecutter screen.
+/anvil                  | `essentialcommands.anvil`         | Open an anvil screen.
 /enderchest             | `essentialcommands.enderchest`    | Open your enderchest screen.
+/wastebin               | `essentialcommands.wastebin`      | Open an inventory screen that will delete all items placed in it when closed.
+/invuln                 | `essentialcommands.invuln.self`   | Make yourself invulnerable (cannot take damage).
+/invuln \<target-player>| `essentialcommands.invuln.others` | Make the target player invulnerable.
+/top                    | `essentialcommands.top`           | Teleport to the top of the highest block at your x,z position.
+/gametime               | `essentialcommands.gametime`      | Get the current in-game time.
+/day                    | `essentialcommands.day`           | Advance the time to the beginning of the next day, if it is nighttime.
 N/A | `essentialcommands.nickname.style.color` | Allows setting colorful nicknames.
 N/A | `essentialcommands.nickname.style.fancy` | Allows setting nicknames that have special formatting (italic, bold, etc.)
 N/A | `essentialcommands.nickname.style.hover` | Allows setting nicknames that show text on hover.
