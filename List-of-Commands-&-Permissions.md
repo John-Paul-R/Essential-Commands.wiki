@@ -17,25 +17,25 @@ Grant access to all subcommands using wildcards, like so:
 
 Command | Permission | Description
 --------|------------|------------
-/tpa \<player>        |   `essentialcommands.tpa`   |   Request to teleport to a player.
-/tpahere \<player>    |   `essentialcommands.tpahere`   | Request that a player teleports to you.
-/tpaccept \<player>   |   `essentialcommands.tpaccept`  |   Accept player's teleport request.
-/tpdeny \<player>     |   `essentialcommands.tpdeny`    |   Deny Player's teleport request.
-/home set \<home_name>    |   `essentialcommands.home.set`  |   Set a personal home location.
-/home tp \<home_name>     |   `essentialcommands.home.tp`   |   Teleport to your home.
-/home delete \<home_name> |   `essentialcommands.home.delete`   |   Delete your home.
-/warp set \<warp_name>      |   `essentialcommands.warp.set`    |   Set a server-wide warp locaiton.
-/warp tp \<warp_name>       |   `essentialcommands.warp.tp` |   Teleport to a warp.
-/warp delete \<warp_name>   |   `essentialcommands.warp.delete` |   Delete a warp.
-/back     |   `essentialcommands.back`  |   Teleport to your previous location.
-/spawn tp \|\| /spawn     |   `essentialcommands.spawn.tp`  |   Teleport to the server spawn.
-/spawn set              |   `essentialcommands.spawn.set`   |   Set the server spawn.
+/tpa \<player>      | `essentialcommands.tpa`       | Request to teleport to a player.
+/tpahere \<player>  | `essentialcommands.tpahere`   | Request that a player teleports to you.
+/tpaccept \<player> | `essentialcommands.tpaccept`  | Accept player's teleport request.
+/tpdeny \<player>   | `essentialcommands.tpdeny`    | Deny Player's teleport request.
+/home set \<home_name>      | `essentialcommands.home.set`                  | Set a personal home location.
+/home tp \<home_name>       | `essentialcommands.home.tp`                   | Teleport to your home.
+/home delete \<home_name>   | `essentialcommands.home.delete`               | Delete your home.
+/warp set \<warp_name>      | `essentialcommands.warp.set`                  | Set a server-wide warp locaiton.
+/warp tp \<warp_name>       | `essentialcommands.warp.tp`                   | Teleport to a warp.
+/warp delete \<warp_name>   |   `essentialcommands.warp.delete`             |   Delete a warp.
+/back   | `essentialcommands.back`  | Teleport to your previous location.
+/spawn tp \|\| /spawn   | `essentialcommands.spawn.tp`  |   Teleport to the server spawn.
+/spawn set              | `essentialcommands.spawn.set` |   Set the server spawn.
 /nickname set \<nickname>                   | `essentialcommands.nickname.self`     | Set your own nickname to specified MinecraftText.
 /nickname set \<target-player> \<nickname>  | `essentialcommands.nickname.others`   | Set target player's nickname to specified MinecraftText.
 /nickname clear                             | `essentialcommands.nickname.self`     | Clear your own nickname.
 /nickname clear \<target-player>            | `essentialcommands.nickname.others`   | Clear target player's nickname.
 /nickname reveal \<player-nickname>         | `essentialcommands.nickname.reveal`   | Get list of players with the provided nickname (String, case-insensitive).
-/randomteleport \|\| /rtp     | `essentialcommands.randomteleport`    | Teleport to a random location a preset (in config) distance from the spawn.
+/randomteleport \|\| /rtp   | `essentialcommands.randomteleport`    | Teleport to a random location a preset (in config) distance from the spawn.
 /fly                    | `essentialcommands.fly.self`      | Toggle ability to fly for self.
 /fly \<target-player>   | `essentialcommands.fly.others`    | Toggle ability to fly for target player.
 /workbench              | `essentialcommands.workbench`     | Open a crafting table screen.
