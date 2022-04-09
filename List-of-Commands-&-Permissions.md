@@ -11,7 +11,7 @@ Grant access to all subcommands using wildcards, like so:
 
 `essentialcommands.<command>.*`
 
-*Note: The config option `use permissions api` must be set to `true` in order for permissions to have an effect.*
+*Note: The config option `use permissions api` must be set to `true` for permissions to have an effect.*
 
 ## Command Permission Nodes
 
@@ -24,8 +24,9 @@ Command | Permission | Description
 /home set \<home_name>      | `essentialcommands.home.set`                  | Set a personal home location.
 /home tp \<home_name>       | `essentialcommands.home.tp`                   | Teleport to your home.
 /home delete \<home_name>   | `essentialcommands.home.delete`               | Delete your home.
-/warp set \<warp_name>      | `essentialcommands.warp.set`                  | Set a server-wide warp locaiton.
-/warp tp \<warp_name>       | `essentialcommands.warp.tp`                   | Teleport to a warp.
+/warp set \<warp_name>      | `essentialcommands.warp.set`                  | Set a server-wide warp location.
+/warp tp \<warp_name>       | `essentialcommands.warp.tp`                   | Teleport to a warp. (grants access to command)
+/warp tp \<warp_name>       | `essentialcommands.warp.tp_named.<warp_name>` | Teleport to the specified warp. (grants access to specific warp)
 /warp delete \<warp_name>   |   `essentialcommands.warp.delete`             |   Delete a warp.
 /back   | `essentialcommands.back`  | Teleport to your previous location.
 /spawn tp \|\| /spawn   | `essentialcommands.spawn.tp`  |   Teleport to the server spawn.
