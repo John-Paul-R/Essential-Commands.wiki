@@ -36,6 +36,7 @@
 | nickname_max_length                       | 32                         | integer                     |
 | nickname_prefix                           | {"text":"~","color":"red"} | MinecraftText               |
 | rtp_radius                                | 1000                       | integer                     |
+| rtp_min_radius                            | `rtp_radius` (1000)        | integer (`<= rtp_radius`)   |
 | rtp_cooldown                              | 30                         | integer                     |
 | rtp_max_attempts                          | 15                         | integer                     |
 | broadcast_to_ops                          | false                      | boolean                     |
