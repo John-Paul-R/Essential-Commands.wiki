@@ -20,8 +20,14 @@
 | enable_nick                               | true                       | boolean                     |
 | enable_rtp                                | true                       | boolean                     |
 | enable_fly                                | true                       | boolean                     |
+| enable_invuln                             | true                       | boolean                     |
 | enable_workbench                          | true                       | boolean                     |
+| enable_anvil                              | false                      | boolean                     |
 | enable_enderchest                         | true                       | boolean                     |
+| enable_wastebin                           | true                       | boolean                     |
+| enable_gametime                           | true                       | boolean                     |
+| enable_motd                               | false                      | boolean                     |
+| enable_afk                                | true                       | boolean                     |
 | home_limit ([Read More][home-limit])      | [1, 2, 5]                  | list of integers            |
 | ~~teleport_cooldown~~                     | 1.0                        | double (seconds)            |
 | teleport_delay                            | 0.0                        | double (seconds)            |
@@ -43,6 +49,9 @@
 | nick_reveal_on_hover                      | true                       | boolean                     |
 | enable_experimental_essentialsx_converter | false                      | boolean                     |
 | grant_lowest_numeric_by_default           | true                       | boolean                     |
+| motd                                      | *A welcome message*        | String (Text)               |
+| afk_prefix                                | "[AFK] " (gray)            | MinecraftText               |
+| invuln_while_afk                          | false                      | boolean                     |
 | language                                  | en_us                      | (see language ids below)    |
 
 *Note: if `use_permissions_api` is set to true, OPs are treated as having all permissions (thus making the `ops_bypass_teleport_rules` config option do nothing).*
