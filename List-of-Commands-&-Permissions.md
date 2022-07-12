@@ -24,10 +24,12 @@ Command | Permission | Description
 /home set \<home_name>      | `essentialcommands.home.set`                  | Set a personal home location.
 /home tp \<home_name>       | `essentialcommands.home.tp`                   | Teleport to your home.
 /home delete \<home_name>   | `essentialcommands.home.delete`               | Delete your home.
+/home list                  | `essentialcommands.home.tp`                   | List your homes. (click one to teleport)
 /warp set \<warp_name>      | `essentialcommands.warp.set`                  | Set a server-wide warp location.
 /warp tp \<warp_name>       | `essentialcommands.warp.tp`                   | Teleport to a warp. (grants access to command)
 /warp tp \<warp_name>       | `essentialcommands.warp.tp_named.<warp_name>` | Teleport to the specified warp. (grants access to specific warp)
-/warp delete \<warp_name>   |   `essentialcommands.warp.delete`             |   Delete a warp.
+/warp delete \<warp_name>   | `essentialcommands.warp.delete`               | Delete a warp.
+/warp list                  | `essentialcommands.warp.tp`                   | List available warps. (click one to teleport)
 /back   | `essentialcommands.back`  | Teleport to your previous location.
 /spawn tp \|\| /spawn   | `essentialcommands.spawn.tp`  |   Teleport to the server spawn.
 /spawn set              | `essentialcommands.spawn.set` |   Set the server spawn.
@@ -50,6 +52,8 @@ Command | Permission | Description
 /top                    | `essentialcommands.top`           | Teleport to the top of the highest block at your x,z position.
 /gametime               | `essentialcommands.gametime`      | Get the current in-game time.
 /day                    | `essentialcommands.day`           | Advance the time to the beginning of the next day, if it is nighttime.
+/afk                    | `essentialcommands.afk`           | Mark yourself as afk until you interact or use `/afk` again. Grants invuln if `invuln_while_afk` is enabled.
+/lastPos                    | `essentialcommands.admin.lasPos` | Get the last possition of the specified (possibly offline) player.
 N/A | `essentialcommands.nickname.style.color` | Allows setting colorful nicknames.
 N/A | `essentialcommands.nickname.style.fancy` | Allows setting nicknames that have special formatting (italic, bold, etc.)
 N/A | `essentialcommands.nickname.style.hover` | Allows setting nicknames that show text on hover.
