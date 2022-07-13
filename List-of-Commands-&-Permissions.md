@@ -26,6 +26,9 @@ Command | Permission | Description
 /home delete \<home_name>   | `essentialcommands.home.delete`               | Delete your home.
 /home list                  | `essentialcommands.home.tp`                   | List your homes. (click one to teleport)
 /warp set \<warp_name>      | `essentialcommands.warp.set`                  | Set a server-wide warp location.
+/home tp_other \<player_name> \<home_name> | `essentialcommands.home_tp_others` | Teleport to the specified home belonging to the specified player. Generally admin only.
+/home tp_offline \<player_name> \<home_name> | `essentialcommands.home_tp_others` | Teleport to the specified home belonging to the specified player, who may be offline. Generally admin only.
+/home list_offline \<player_name> \<home_name> | `essentialcommands.home_tp_others` | List the homes of the specified player, who may be offline. Generally admin only.
 /warp tp \<warp_name>       | `essentialcommands.warp.tp`                   | Teleport to a warp. (grants access to command)
 /warp tp \<warp_name>       | `essentialcommands.warp.tp_named.<warp_name>` | Teleport to the specified warp. (grants access to specific warp)
 /warp delete \<warp_name>   | `essentialcommands.warp.delete`               | Delete a warp.
@@ -69,6 +72,7 @@ Permission | Description
 `essentialcommands.bypass.teleport_delay` | Ignore `teleport_delay`.
 `essentialcommands.bypass.allow_teleport_between_dimensions` | Ignore `allow_teleport_between_dimensions`.
 `essentialcommands.bypass.teleport_interrupt_on_damaged` | Ignore `teleport_interrupt_on_damaged`.
+`essentialcommands.bypass.teleport_interrupt_on_move` | Ignore `teleport_interrupt_on_move`.
 
 ## Types
 
