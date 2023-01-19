@@ -100,7 +100,9 @@ Examples: `"Alexandra"`, `{"text":"Alex","color":"green","bold":true}`
 
 List of supported language ids (use these in the "language" config option):
 
-  - en_us
-  - zh_cn (Courtesy of @MikhailTapio)
+- en_us
+- pt_br (Courtesy of AnonymozzY on CF)
+- ru_ru (Courtesy of @oldBrowze)
+- zh_cn (Courtesy of @MikhailTapio, @deluxghost, @Leo204_LKY)
 
 [home-limit]: https://github.com/John-Paul-R/Essential-Commands/wiki/Home-Limit
