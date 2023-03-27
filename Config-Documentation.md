@@ -1,6 +1,8 @@
 
 # Config Documentation
 
+The config file can be found at `config/EssentialCommands.properties`
+
 ## Options
 
 *Options marked with ~~strikethrough~~ are not yet fully implemented.*
