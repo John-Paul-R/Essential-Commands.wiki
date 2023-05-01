@@ -40,6 +40,7 @@ The config file can be found at `config/EssentialCommands.properties`
 | teleport_interrupt_on_damaged                          | true                       | boolean                     |
 | allow_teleport_between_dimensions                      | true                       | boolean                     |
 | ops_bypass_teleport_rules                              | true                       | boolean                     |
+| nickname_above_head                                    | false                      | boolean                     |
 | nicknames_in_player_list                               | true                       | boolean                     |
 | nickname_max_length                                    | 32                         | integer                     |
 | nickname_prefix                                        | {"text":"~","color":"red"} | MinecraftText               |
