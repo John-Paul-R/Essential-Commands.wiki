@@ -114,7 +114,7 @@ Valid values:
 - NoBed
 - SameWorld
 
-# Expression
+### Expression
 
 An expression is a special type of config option value. It can be used to
 represent multiple conditions at once.
