@@ -29,7 +29,7 @@ Command | Permission | Description
 /home tp_other \<player_name> \<home_name> | `essentialcommands.home_tp_others` | Teleport to the specified home belonging to the specified player. Generally admin only.
 /home tp_offline \<player_name> \<home_name> | `essentialcommands.home_tp_others` | Teleport to the specified home belonging to the specified player, who may be offline. Generally admin only.
 /home list_offline \<player_name> \<home_name> | `essentialcommands.home_tp_others` | List the homes of the specified player, who may be offline. Generally admin only.
-/home overwritehome \<home_name> | `essentialcommands.home.set` | Set a personal home location, overwriting any existing home with the sanem name.
+/home overwritehome \<home_name> | `essentialcommands.home.set` | Set a personal home location, overwriting any existing home with the same name.
 /warp tp \<warp_name>       | `essentialcommands.warp.tp`                   | Teleport to a warp. (grants access to command)
 /warp tp \<warp_name>       | `essentialcommands.warp.tp_named.<warp_name>` | Teleport to the specified warp. (grants access to specific warp)
 /warp delete \<warp_name>   | `essentialcommands.warp.delete`               | Delete a warp.
