@@ -29,6 +29,7 @@ Command | Permission | Description
 /home tp_other \<player_name> \<home_name> | `essentialcommands.home_tp_others` | Teleport to the specified home belonging to the specified player. Generally admin only.
 /home tp_offline \<player_name> \<home_name> | `essentialcommands.home_tp_others` | Teleport to the specified home belonging to the specified player, who may be offline. Generally admin only.
 /home list_offline \<player_name> \<home_name> | `essentialcommands.home_tp_others` | List the homes of the specified player, who may be offline. Generally admin only.
+/home overwritehome \<home_name> | `essentialcommands.home.set` | Set a personal home location, overwriting any existing home with the sanem name.
 /warp tp \<warp_name>       | `essentialcommands.warp.tp`                   | Teleport to a warp. (grants access to command)
 /warp tp \<warp_name>       | `essentialcommands.warp.tp_named.<warp_name>` | Teleport to the specified warp. (grants access to specific warp)
 /warp delete \<warp_name>   | `essentialcommands.warp.delete`               | Delete a warp.
@@ -44,6 +45,10 @@ Command | Permission | Description
 /randomteleport \|\| /rtp   | `essentialcommands.randomteleport`    | Teleport to a random location a preset (in config) distance from the spawn.
 /fly                    | `essentialcommands.fly.self`      | Toggle ability to fly for self.
 /fly \<target-player>   | `essentialcommands.fly.others`    | Toggle ability to fly for target player.
+/fly speed \<fly_speed> | `essentialcommands.fly.self`      | Change flight speed for self.
+/fly speed reset        | `essentialcommands.fly.self`      | Reset flight speed to default for self.
+/fly speed \<target-player> \<fly_speed> | `essentialcommands.fly.others` | Change flight speed for target player.
+/fly speed \<target-player> reset        | `essentialcommands.fly.others` | Reset flight speed to default for target player.
 /workbench              | `essentialcommands.workbench`     | Open a workbench (crafting table) screen.
 /grindstone             | `essentialcommands.workbench`     | Open a grindstone screen.
 /stonecutter            | `essentialcommands.workbench`     | Open a stonecutter screen.
@@ -56,7 +61,16 @@ Command | Permission | Description
 /gametime               | `essentialcommands.gametime`      | Get the current in-game time.
 /day                    | `essentialcommands.day`           | Advance the time to the beginning of the next day, if it is nighttime.
 /afk                    | `essentialcommands.afk`           | Mark yourself as afk until you interact or use `/afk` again. Grants invuln if `invuln_while_afk` is enabled.
-/lastPos                    | `essentialcommands.admin.lasPos` | Get the last possition of the specified (possibly offline) player.
+/bed                    | `essentialcommands.bed`           | Teleport yourself to you vanilla bed spawn / spawnpoint.
+/lastPos \<target-player> | `essentialcommands.admin.lasPos` | Get the last possition of the specified (possibly offline) player.
+/rules                  | `essentialcommands.rules`         | Print the rules to the chat for self
+/rules reload           | `essentialcommands.rules_reload`  | Reload the rules from the rules file.
+/feed                   | `essentialcommands.feed.self`     | Fill your hunger bar & clear exhaustion.
+/feed \<target-player>  | `essentialcommands.feed.others`   | Fill the target player's hunger bar & clear exhaustion.
+/heal                   | `essentialcommands.heal.self`     | Fill your health.
+/heal \<target-player>  | `essentialcommands.heal.others`   | Fill the target player's health.
+/extinguish                  | `essentialcommands.extinguish.self`   | Stop burning on self.
+/extinguish \<target-player> | `essentialcommands.extinguish.others` | Stop burning on terget player.
 N/A | `essentialcommands.nickname.style.color` | Allows setting colorful nicknames.
 N/A | `essentialcommands.nickname.style.fancy` | Allows setting nicknames that have special formatting (italic, bold, etc.)
 N/A | `essentialcommands.nickname.style.hover` | Allows setting nicknames that show text on hover.
