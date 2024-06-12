@@ -11,58 +11,58 @@ The config file can be found at `config/EssentialCommands.properties`
 
 | Config Var                                             | Default Value              | Acceptable Values           |
 | ------------------------------------------------------ | -------------------------- | --------------------------- |
-| formatting_default                                     | gold                       | Formatting Code, Style JSON |
-| formatting_accent                                      | light_purple               | Formatting Code, Style JSON |
-| formatting_error                                       | red                        | Formatting Code, Style JSON |
+| ~~teleport_cooldown~~                                  | 1.0                        | double (seconds)            |
+| afk_prefix                                             | "[AFK] " (gray)            | MinecraftText               |
+| allow_back_on_death                                    | false                      | boolean                     |
+| allow_teleport_between_dimensions                      | true                       | boolean                     |
+| auto_afk_enabled                                       | true                       | boolean                     |
+| auto_afk_time                                          | PT15M                      | duration                    |
+| broadcast_to_ops                                       | false                      | boolean                     |
+| check_for_updates                                      | true                       | boolean                     |
+| enable_afk                                             | true                       | boolean                     |
+| enable_anvil                                           | false                      | boolean                     |
 | enable_back                                            | true                       | boolean                     |
+| enable_enderchest                                      | true                       | boolean                     |
+| enable_experimental_essentialsx_converter              | false                      | boolean                     |
+| enable_fly                                             | true                       | boolean                     |
+| enable_gametime                                        | true                       | boolean                     |
 | enable_home                                            | true                       | boolean                     |
+| enable_invuln                                          | true                       | boolean                     |
+| enable_motd                                            | false                      | boolean                     |
+| enable_nick                                            | true                       | boolean                     |
+| enable_rtp                                             | true                       | boolean                     |
 | enable_spawn                                           | true                       | boolean                     |
 | enable_tpa                                             | true                       | boolean                     |
 | enable_warp                                            | true                       | boolean                     |
-| enable_nick                                            | true                       | boolean                     |
-| enable_rtp                                             | true                       | boolean                     |
-| enable_fly                                             | true                       | boolean                     |
-| enable_invuln                                          | true                       | boolean                     |
-| enable_workbench                                       | true                       | boolean                     |
-| enable_anvil                                           | false                      | boolean                     |
-| enable_enderchest                                      | true                       | boolean                     |
 | enable_wastebin                                        | true                       | boolean                     |
-| enable_gametime                                        | true                       | boolean                     |
-| enable_motd                                            | false                      | boolean                     |
-| enable_afk                                             | true                       | boolean                     |
-| home_limit ([Read More][home-limit])                   | [1, 2, 5]                  | list of integers            |
-| ~~teleport_cooldown~~                                  | 1.0                        | double (seconds)            |
-| teleport_delay                                         | 0.0                        | double (seconds)            |
-| allow_back_on_death                                    | false                      | boolean                     |
-| teleport_request_duration                              | 60                         | integer (seconds)           |
-| use_permissions_api                                    | false                      | boolean                     |
-| check_for_updates                                      | true                       | boolean                     |
-| teleport_interrupt_on_damaged                          | true                       | boolean                     |
-| allow_teleport_between_dimensions                      | true                       | boolean                     |
-| ops_bypass_teleport_rules                              | true                       | boolean                     |
-| nickname_above_head                                    | false                      | boolean                     |
-| nicknames_in_player_list                               | true                       | boolean                     |
-| nickname_max_length                                    | 32                         | integer                     |
-| nickname_prefix                                        | {"text":"~","color":"red"} | MinecraftText               |
-| rtp_radius                                             | 1000                       | integer                     |
-| rtp_min_radius                                         | `rtp_radius` (1000)        | integer (`<= rtp_radius`)   |
-| rtp_cooldown                                           | 30                         | integer                     |
-| rtp_max_attempts                                       | 15                         | integer                     |
-| broadcast_to_ops                                       | false                      | boolean                     |
-| nick_reveal_on_hover                                   | true                       | boolean                     |
-| enable_experimental_essentialsx_converter              | false                      | boolean                     |
-| grant_lowest_numeric_by_default                        | true                       | boolean                     |
-| motd                                                   | *A welcome message*        | String (Text)               |
-| afk_prefix                                             | "[AFK] " (gray)            | MinecraftText               |
-| auto_afk_enabled                                       | true                       | boolean                     |
-| auto_afk_time                                          | PT15M                      | duration                    |
-| register_top_level_commands                            | true                       | boolean                     |
+| enable_workbench                                       | true                       | boolean                     |
 | excluded_top_level_commands                            | []                         | list of command names       |
-| respawn_at_ec_spawn                                    | Never                      | RespawnCondition Expression |
-| persist_back_location                                  | false                      | boolean                     |
-| recheck_player_ability_permissions_on_dimension_change | false                      | boolean                     |
+| formatting_accent                                      | light_purple               | Formatting Code, Style JSON |
+| formatting_default                                     | gold                       | Formatting Code, Style JSON |
+| formatting_error                                       | red                        | Formatting Code, Style JSON |
+| grant_lowest_numeric_by_default                        | true                       | boolean                     |
+| home_limit ([Read More][home-limit])                   | [1, 2, 5]                  | list of integers            |
 | invuln_while_afk                                       | false                      | boolean                     |
 | language                                               | en_us                      | (see language ids below)    |
+| motd                                                   | *A welcome message*        | String (Text)               |
+| nick_reveal_on_hover                                   | true                       | boolean                     |
+| nickname_above_head                                    | false                      | boolean                     |
+| nickname_max_length                                    | 32                         | integer                     |
+| nickname_prefix                                        | {"text":"~","color":"red"} | MinecraftText               |
+| nicknames_in_player_list                               | true                       | boolean                     |
+| ops_bypass_teleport_rules                              | true                       | boolean                     |
+| persist_back_location                                  | false                      | boolean                     |
+| recheck_player_ability_permissions_on_dimension_change | false                      | boolean                     |
+| register_top_level_commands                            | true                       | boolean                     |
+| respawn_at_ec_spawn                                    | Never                      | RespawnCondition Expression |
+| rtp_cooldown                                           | 30                         | integer                     |
+| rtp_max_attempts                                       | 15                         | integer                     |
+| rtp_min_radius                                         | `rtp_radius` (1000)        | integer (`<= rtp_radius`)   |
+| rtp_radius                                             | 1000                       | integer                     |
+| teleport_delay                                         | 0.0                        | double (seconds)            |
+| teleport_interrupt_on_damaged                          | true                       | boolean                     |
+| teleport_request_duration                              | 60                         | integer (seconds)           |
+| use_permissions_api                                    | false                      | boolean                     |
 
 *Note: if `use_permissions_api` is set to true, OPs are treated as having all permissions (thus making the `ops_bypass_teleport_rules` config option do nothing).*
 
