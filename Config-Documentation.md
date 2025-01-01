@@ -56,6 +56,7 @@ The config file can be found at `config/EssentialCommands.properties`
 | register_top_level_commands                            | true                       | boolean                     |
 | respawn_at_ec_spawn                                    | Never                      | RespawnCondition Expression |
 | rtp_cooldown                                           | 30                         | integer                     |
+| rtp_enabled_worlds                                     | overworld                  | world name (ex `the_nether`)|
 | rtp_max_attempts                                       | 15                         | integer                     |
 | rtp_min_radius                                         | `rtp_radius` (1000)        | integer (`<= rtp_radius`)   |
 | rtp_radius                                             | 1000                       | integer                     |
