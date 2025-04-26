@@ -62,6 +62,7 @@ Command | Permission | Description
 /day                    | `essentialcommands.day`           | Advance the time to the beginning of the next day, if it is nighttime.
 /afk                    | `essentialcommands.afk`           | Mark yourself as afk until you interact or use `/afk` again. Grants invuln if `invuln_while_afk` is enabled.
 /bed                    | `essentialcommands.bed`           | Teleport yourself to you vanilla bed spawn / spawnpoint.
+/sleep                  | `essentialcommands.sleep`         | Start sleeping, no matter where you are!
 /lastPos \<target-player> | `essentialcommands.admin.lasPos` | Get the last possition of the specified (possibly offline) player.
 /rules                  | `essentialcommands.rules`         | Print the rules to the chat for self
 /rules reload           | `essentialcommands.rules_reload`  | Reload the rules from the rules file.
