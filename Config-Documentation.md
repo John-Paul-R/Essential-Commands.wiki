@@ -31,6 +31,7 @@ The config file can be found at `config/EssentialCommands.properties`
 | enable_motd                                            | false                      | boolean                     |
 | enable_nick                                            | true                       | boolean                     |
 | enable_rtp                                             | true                       | boolean                     |
+| enable_sleep                                           | false                      | boolean                     |
 | enable_spawn                                           | true                       | boolean                     |
 | enable_tpa                                             | true                       | boolean                     |
 | enable_warp                                            | true                       | boolean                     |
@@ -60,6 +61,8 @@ The config file can be found at `config/EssentialCommands.properties`
 | rtp_max_attempts                                       | 15                         | integer                     |
 | rtp_min_radius                                         | `rtp_radius` (1000)        | integer (`<= rtp_radius`)   |
 | rtp_radius                                             | 1000                       | integer                     |
+| sleep_invuln                                           | false                      | boolean                     |
+| sleep_near_monsters                                    | false                      | boolean                     |
 | teleport_delay                                         | 0.0                        | double (seconds)            |
 | teleport_interrupt_on_damaged                          | true                       | boolean                     |
 | teleport_request_duration                              | 60                         | integer (seconds)           |
