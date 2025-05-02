@@ -1,0 +1,1 @@
+This wiki is archived. [Go to the new wiki](https://john-paul-r.github.io/Essential-Commands/#/)
